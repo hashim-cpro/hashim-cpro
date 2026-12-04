@@ -13,8 +13,8 @@
 - [hashim-cpro/mouse](https://github.com/hashim-cpro/mouse) -  (4 months ago)
 
 #### 🧑‍💻 Latest Pull Requests:
+- [Kenzamn/lily: rename main html file to index for deployment on GitHub pages](https://github.com/Kenzamn/lily/pull/4) (OPEN): today
 - [hackclub/blueprint: fix typos in blinky leds guide](https://github.com/hackclub/blueprint/pull/130) (MERGED): 1 year ago
-- [hackclub/YSWS-Catalog: added moonshot and midnight](https://github.com/hackclub/YSWS-Catalog/pull/174) (MERGED): 1 year ago
 
 #### 📡 My All Time [Hackatime](https://hackatime.hackclub.com) Stats
 ```
