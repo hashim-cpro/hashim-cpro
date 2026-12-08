@@ -19,13 +19,13 @@
 #### 📡 My All Time [Hackatime](https://hackatime.hackclub.com) Stats
 ```
 💾 Languages:
-JavaScript      274h 21m     ███████████░░░░░░░░░░░░░░  44.26%
-Other           95h 4m       ███░░░░░░░░░░░░░░░░░░░░░░  15.34%
+JavaScript      274h 21m     ███████████░░░░░░░░░░░░░░  44.25%
+Other           95h 4m       ███░░░░░░░░░░░░░░░░░░░░░░  15.33%
 JSX             75h 31m      ███░░░░░░░░░░░░░░░░░░░░░░  12.18%
 Markdown        59h 44m      ██░░░░░░░░░░░░░░░░░░░░░░░   9.64%
-Lapse           38h 54m      █░░░░░░░░░░░░░░░░░░░░░░░░   6.28%
+Lapse           38h 54m      █░░░░░░░░░░░░░░░░░░░░░░░░   6.27%
 
-Total: 619h 53m 11s
+Total: 620h 28s
 ```
 #### 📮 Want to Contact me? (I don't bite)
 ```
