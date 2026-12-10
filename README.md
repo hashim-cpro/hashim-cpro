@@ -6,8 +6,8 @@
 - 🐧 wannabe hardware guy
 
 #### 👷‍♂️ Latest Contributions:
+- [hashim-cpro/overdrive-climb](https://github.com/hashim-cpro/overdrive-climb) - Cooking a fun game, stay around and find out! Star the project to show your support!  (today)
 - [NexusOS-Org/policies](https://github.com/NexusOS-Org/policies) -  (4 days ago)
-- [hashim-cpro/overdrive-climb](https://github.com/hashim-cpro/overdrive-climb) -  (1 week ago)
 - [hashim-cpro/ultimate-keyboard](https://github.com/hashim-cpro/ultimate-keyboard) - The best keyboard!  (2 months ago)
 - [hashim-cpro/usb-hub](https://github.com/hashim-cpro/usb-hub) -  (4 months ago)
 - [hashim-cpro/onepad-case](https://github.com/hashim-cpro/onepad-case) -  (4 months ago)
@@ -22,10 +22,10 @@
 JavaScript      274h 21m     ███████████░░░░░░░░░░░░░░  44.25%
 Other           95h 4m       ███░░░░░░░░░░░░░░░░░░░░░░  15.33%
 JSX             75h 31m      ███░░░░░░░░░░░░░░░░░░░░░░  12.18%
-Markdown        59h 44m      ██░░░░░░░░░░░░░░░░░░░░░░░   9.64%
+Markdown        59h 44m      ██░░░░░░░░░░░░░░░░░░░░░░░   9.63%
 Lapse           38h 54m      █░░░░░░░░░░░░░░░░░░░░░░░░   6.27%
 
-Total: 620h 28s
+Total: 620h 5m 4s
 ```
 #### 📮 Want to Contact me? (I don't bite)
 ```
