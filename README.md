@@ -6,16 +6,16 @@
 - 🐧 wannabe hardware guy
 
 #### 👷‍♂️ Latest Contributions:
-- [hashim-cpro/React-POS](https://github.com/hashim-cpro/React-POS) - A POS that actually works.(sometimes) (1 day ago)
-- [hashim-cpro/overdrive-climb](https://github.com/hashim-cpro/overdrive-climb) - Cooking a fun game, stay around and find out! Star the project to show your support!  (1 day ago)
-- [hashim-cpro/pawmap](https://github.com/hashim-cpro/pawmap) -  (1 day ago)
+- [hashim-cpro/React-POS](https://github.com/hashim-cpro/React-POS) - A POS that actually works.(sometimes) (2 days ago)
+- [hashim-cpro/overdrive-climb](https://github.com/hashim-cpro/overdrive-climb) - Cooking a fun game, stay around and find out! Star the project to show your support!  (2 days ago)
+- [hashim-cpro/pawmap](https://github.com/hashim-cpro/pawmap) -  (2 days ago)
 - [NexusOS-Org/policies](https://github.com/NexusOS-Org/policies) -  (1 week ago)
 - [hashim-cpro/ultimate-keyboard](https://github.com/hashim-cpro/ultimate-keyboard) - The best keyboard!  (2 months ago)
 
 #### 🧑‍💻 Latest Pull Requests:
-- [hashim-cpro/pawmap: Add PawMap mobile app (Expo + React Native)](https://github.com/hashim-cpro/pawmap/pull/3) (OPEN): 1 day ago
-- [hashim-cpro/React-POS: Monorepo, sync engine, real ledger schema and khata (no more blobs)](https://github.com/hashim-cpro/React-POS/pull/74) (OPEN): 1 day ago
-- [hashim-cpro/pawmap: Add Vercel config for pawmap.vercel.app](https://github.com/hashim-cpro/pawmap/pull/2) (OPEN): 1 day ago
+- [hashim-cpro/pawmap: Add PawMap mobile app (Expo + React Native)](https://github.com/hashim-cpro/pawmap/pull/3) (OPEN): 2 days ago
+- [hashim-cpro/React-POS: Monorepo, sync engine, real ledger schema and khata (no more blobs)](https://github.com/hashim-cpro/React-POS/pull/74) (OPEN): 2 days ago
+- [hashim-cpro/pawmap: Add Vercel config for pawmap.vercel.app](https://github.com/hashim-cpro/pawmap/pull/2) (OPEN): 2 days ago
 
 #### 📡 My All Time [Hackatime](https://hackatime.hackclub.com) Stats
 ```
