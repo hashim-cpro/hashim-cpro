@@ -9,8 +9,8 @@
 - [hashim-cpro/DLD-Project](https://github.com/hashim-cpro/DLD-Project) -  (today)
 - [hashim-cpro/games](https://github.com/hashim-cpro/games) -  (1 week ago)
 - [hashim-cpro/rasberrypi-5-case](https://github.com/hashim-cpro/rasberrypi-5-case) - A Rasberry pi 5 case with a custom wall mount.  (1 week ago)
-- [hashim-cpro/pawmap](https://github.com/hashim-cpro/pawmap) -  (2 weeks ago)
 - [hashim-cpro/overdrive-climb](https://github.com/hashim-cpro/overdrive-climb) - Cooking a fun game, stay around and find out! Star the project to show your support!  (2 weeks ago)
+- [hashim-cpro/pawmap](https://github.com/hashim-cpro/pawmap) -  (2 weeks ago)
 
 #### 🧑‍💻 Latest Pull Requests:
 - [hashim-cpro/pawmap: Add PawMap mobile app (Expo + React Native)](https://github.com/hashim-cpro/pawmap/pull/3) (OPEN): 2 weeks ago
@@ -20,13 +20,13 @@
 #### 📡 My All Time [Hackatime](https://hackatime.hackclub.com) Stats
 ```
 💾 Languages:
-JavaScript      275h 6m      ███████████░░░░░░░░░░░░░░  44.16%
-Other           96h 46m      ███░░░░░░░░░░░░░░░░░░░░░░  15.53%
-JSX             75h 31m      ███░░░░░░░░░░░░░░░░░░░░░░  12.12%
-Markdown        59h 48m      ██░░░░░░░░░░░░░░░░░░░░░░░   9.60%
-Lapse           38h 54m      █░░░░░░░░░░░░░░░░░░░░░░░░   6.24%
+JavaScript      275h 6m      ██████████░░░░░░░░░░░░░░░  43.72%
+Other           102h 41m     ████░░░░░░░░░░░░░░░░░░░░░  16.32%
+JSX             75h 31m      ███░░░░░░░░░░░░░░░░░░░░░░  12.00%
+Markdown        59h 51m      ██░░░░░░░░░░░░░░░░░░░░░░░   9.51%
+Lapse           38h 54m      █░░░░░░░░░░░░░░░░░░░░░░░░   6.18%
 
-Total: 622h 57m 23s
+Total: 629h 10m 52s
 ```
 #### 📮 Want to Contact me? (I don't bite)
 ```
