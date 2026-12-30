@@ -6,10 +6,10 @@
 - 🐧 wannabe hardware guy
 
 #### 👷‍♂️ Latest Contributions:
-- [hashim-cpro/DLD-Project](https://github.com/hashim-cpro/DLD-Project) -  (3 days ago)
+- [hashim-cpro/DLD-Project](https://github.com/hashim-cpro/DLD-Project) -  (today)
 - [hashim-cpro/games](https://github.com/hashim-cpro/games) -  (1 week ago)
 - [hashim-cpro/rasberrypi-5-case](https://github.com/hashim-cpro/rasberrypi-5-case) - A Rasberry pi 5 case with a custom wall mount.  (1 week ago)
-- [hashim-cpro/React-POS](https://github.com/hashim-cpro/React-POS) - A POS that actually works.(sometimes) (2 weeks ago)
+- [hashim-cpro/pawmap](https://github.com/hashim-cpro/pawmap) -  (2 weeks ago)
 - [hashim-cpro/overdrive-climb](https://github.com/hashim-cpro/overdrive-climb) - Cooking a fun game, stay around and find out! Star the project to show your support!  (2 weeks ago)
 
 #### 🧑‍💻 Latest Pull Requests:
